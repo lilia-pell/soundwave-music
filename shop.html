@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Soundwave Music | Shop </title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+
+        <div class="announcement">
+            Free shipping on orders over 100$ 
+        </div>
+
+        <header class="site-header">
+        <a href="index.html" class="logo">soundwave.</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Shop the collection.</h1>
+            <p>Find your next favourite sound.</p>
+        </section>
+
+        <section class="shop-section">
+
+            <div class="search-container">
+                <label for="product-search">Search our products</label>
+                <input type="search"
+                       id="product-search"
+                       placeholder="Search products...">
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn selected"
+                        data-category="all">All products</button>
+
+                <button class="filter-btn"
+                        data-category="vinyl">Vinyl</button>
+
+                <button class="filter-btn"
+                        data-category="instruments">Instruments</button>
+
+                <button class="filter-btn"
+                        data-category="accessories">Accessories</button>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card"
+                         data-category="accessories">
+                    <img src="imagess/headphones.jpg"
+                         alt="Pastel pink studio headphones">
+                    <div class="product-info">
+                        <h2>Studio Headphones</h2>
+                        <p>Comfortable headphones for everyday listening.</p>
+                        <p class="price">$89.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                         data-category="vinyl">
+                    <img src="imagess/vinyl.jpg"
+                         alt="Classic vinyl record">
+                    <div class="product-info">
+                        <h2>Classic Vinyl</h2>
+                        <p>Timeless music with a warm analogue sound.</p>
+                        <p class="price">$34.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                         data-category="instruments">
+                    <img src="imagess/guitar.jpg"
+                         alt="Electric guitar">
+                    <div class="product-info">
+                        <h2>Electric Guitar</h2>
+                        <p>A versatile guitar for every skill level.</p>
+                        <p class="price">$299.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                         data-category="accessories">
+                    <img src="imagess/record-player.jpg"
+                         alt="Modern record player">
+                    <div class="product-info">
+                        <h2>Record Player</h2>
+                        <p>A modern way to enjoy your vinyl collection.</p>
+                        <p class="price">$149.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                         data-category="instruments">
+                    <img src="imagess/acoustic.jpg"
+                         alt="Acoustic guitar">
+                    <div class="product-info">
+                        <h2>Acoustic Guitar</h2>
+                        <p>Natural tones and a timeless design.</p>
+                        <p class="price">$199.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card"
+                         data-category="accessories">
+                    <img src="imagess/speaker.jpg"
+                         alt="Portable Bluetooth speaker">
+                    <div class="product-info">
+                        <h2>Portable Speaker</h2>
+                        <p>Take your favourite music anywhere.</p>
+                        <p class="price">$59.99</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="no-results" hidden>
+                No products found. Try another search.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Soundwave Music | Vancouver, BC</p>
+        <p>Music for every moment.</p>
+    </footer>
+
+
+    </body>
+</html>
